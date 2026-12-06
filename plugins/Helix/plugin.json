@@ -1,0 +1,28 @@
+{
+  "name": "Helix",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PhLx",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Helix",
+  "knobs": [
+    { "parameter": 3, "label": "Shift" },
+    { "parameter": 6, "label": "Feedbk" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 7, "label": "Delay" },
+    { "parameter": 5, "label": "Dir" },
+    { "parameter": 8, "label": "Tone" }
+  ],
+  "file32": "VST/helix-arm32.so",
+  "file64": "VST/helix-arm64.so",
+  "description": "Spiral shifter: a single-sideband frequency shifter inside a feedback delay, for barber-pole sweeps that rise or fall forever, echoes that climb on every repeat, and metallic ring tones.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

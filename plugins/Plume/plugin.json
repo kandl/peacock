@@ -1,0 +1,17 @@
+{
+  "name": "Plume",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PGFZ",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/plume-arm32.so",
+  "file64": "VST/plume-arm64.so",
+  "description": "Plume: a polyphonic granular synth. Eight voices scatter grains from eight bundled sources (or your own WAVs) through a filter and envelope.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

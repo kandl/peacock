@@ -1,0 +1,28 @@
+{
+  "name": "Relic",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PrLc",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Relic",
+  "knobs": [
+    { "parameter": 10, "label": "Wear" },
+    { "parameter": 8, "label": "Feedback" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Length" },
+    { "parameter": 16, "label": "Speed" },
+    { "parameter": 19, "label": "Wow" }
+  ],
+  "file32": "VST/relic-arm32.so",
+  "file64": "VST/relic-arm64.so",
+  "description": "Disintegrating tape loop: records the input onto a loop of tape that dulls, flakes, saturates, hisses and wavers a little more with every pass.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

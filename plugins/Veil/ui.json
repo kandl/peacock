@@ -1,0 +1,32 @@
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "name": "VEIL",
+      "controls": [
+        { "param": "Mode", "widget": "knob", "overlay": "menu" },
+        { "param": "Delay", "widget": "knob" },
+        { "param": "Character", "widget": "switch" },
+        { "param": "Output", "widget": "fader" },
+
+        { "param": "Voices", "widget": "knob", "overlay": "menu" },
+        { "param": "Drift", "widget": "knob" },
+        { "param": "Tone", "widget": "knob", "polarity": "bipolar" },
+        "empty",
+
+        { "param": "Rate", "widget": "knob" },
+        { "param": "Width", "widget": "knob" },
+        { "param": "Low Cut", "widget": "knob" },
+        "empty",
+
+        { "param": "Depth", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+        { "param": "Feedback", "widget": "knob" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

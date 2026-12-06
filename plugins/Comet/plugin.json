@@ -1,0 +1,28 @@
+{
+  "name": "Comet",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PcMt",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Comet",
+  "knobs": [
+    { "parameter": 3, "label": "Path" },
+    { "parameter": 6, "label": "Rate" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 8, "label": "Distance" },
+    { "parameter": 16, "label": "Room" },
+    { "parameter": 13, "label": "Spread" }
+  ],
+  "file32": "VST/comet-arm32.so",
+  "file64": "VST/comet-arm64.so",
+  "description": "Spatial mover: flies the sound round your head on a circle, a figure of eight, a swing, a fly-by or a wander, binaural on headphones, with distance, Doppler and a small room on any speakers, locked to the bar.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

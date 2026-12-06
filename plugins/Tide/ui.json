@@ -1,0 +1,80 @@
+{
+  "kit": "lime",
+  "pages": [
+    {
+      "name": "TIDE",
+      "controls": [
+        { "param": "Type A", "widget": "knob", "overlay": "menu" },
+        { "param": "Type B", "widget": "knob", "overlay": "menu" },
+        { "param": "Routing", "widget": "knob", "overlay": "menu" },
+        { "param": "Output", "widget": "fader" },
+
+        { "param": "Cutoff A", "widget": "knob" },
+        { "param": "Cutoff B", "widget": "knob" },
+        { "param": "Drive", "widget": "knob" },
+        { "param": "Dice", "widget": "switch" },
+
+        { "param": "Resonance A", "widget": "knob" },
+        { "param": "Resonance B", "widget": "knob" },
+        { "param": "Spread", "widget": "knob" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" },
+
+        { "param": "Morph A", "widget": "knob" },
+        { "param": "Morph B", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+        "empty"
+      ]
+    },
+    {
+      "name": "LFO",
+      "controls": [
+        { "param": "LFO Sync", "widget": "switch" },
+        { "param": "LFO Phase", "widget": "knob" },
+        "empty",
+        "empty",
+
+        { "param": "LFO Rate", "widget": "knob", "visibleWhen": { "param": "LFO Sync", "choice": "Off" } },
+        { "param": "LFO>Cut A", "widget": "knob", "polarity": "bipolar" },
+        "empty",
+        "empty",
+
+        { "param": "LFO Div", "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "LFO Sync", "choice": "On" } },
+        { "param": "LFO>Cut B", "widget": "knob", "polarity": "bipolar" },
+        "empty",
+        "empty",
+
+        { "param": "LFO Shape", "widget": "knob", "overlay": "menu" },
+        { "param": "LFO>Res", "widget": "knob", "polarity": "bipolar" },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "SWELL",
+      "controls": [
+        { "param": "Attack", "widget": "knob" },
+        { "param": "Env>Cut A", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift Rate", "widget": "knob" },
+        "empty",
+
+        { "param": "Release", "widget": "knob" },
+        { "param": "Env>Cut B", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift>Cut A", "widget": "knob", "polarity": "bipolar" },
+        "empty",
+
+        { "param": "Sensitivity", "widget": "knob" },
+        { "param": "Env>Res", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift>Cut B", "widget": "knob", "polarity": "bipolar" },
+        "empty",
+
+        "empty",
+        "empty",
+        { "param": "Drift>Res", "widget": "knob", "polarity": "bipolar" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

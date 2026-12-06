@@ -1,0 +1,40 @@
+{
+  "kit": "cyan",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "CLOUD",
+      "controls": [
+        { "param": "Mix",       "widget": "knob" },
+        { "param": "Size",      "widget": "knob" },
+        { "param": "Pitch",     "widget": "knob", "polarity": "bipolar" },
+        { "param": "Freeze",    "widget": "switch" },
+
+        { "param": "Delay",     "widget": "knob" },
+        { "param": "Density",   "widget": "knob", "visibleWhen": { "param": "Sync", "choice": "Free" } },
+        { "param": "Pitch Rnd", "widget": "knob" },
+        { "param": "Feedback",  "widget": "fader" },
+
+        { "param": "Spray",     "widget": "knob" },
+        { "param": "Sync",      "widget": "knob", "overlay": "menu" },
+        { "param": "Reverse",   "widget": "fader" },
+        { "param": "Tone",      "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Window",    "widget": "switch" },
+        { "param": "Spread",    "widget": "fader" },
+        { "param": "Shift Int", "widget": "knob", "overlay": "menu" },
+        { "param": "Shift Amt", "widget": "fader" }
+      ]
+    },
+    {
+      "name": "OUT",
+      "controls": [
+        { "param": "Output", "widget": "fader" },
+        "empty",
+        "empty",
+        "empty"
+      ]
+    }
+  ],
+  "style": { "background": "ff121a1c" }
+}

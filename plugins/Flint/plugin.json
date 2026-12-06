@@ -1,0 +1,17 @@
+{
+  "name": "Flint",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PfLn",
+  "numInputs": 0,
+  "numOutputs": 8,
+  "category": "Drums",
+  "file32": "VST/flint-arm32.so",
+  "file64": "VST/flint-arm64.so",
+  "description": "Drum synthesizer for sound design: eight synthesised voices, each with four analog, FM, physical or noise models, per-hit variation, drift, a driven bus and four stereo outputs.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

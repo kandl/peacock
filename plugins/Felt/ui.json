@@ -1,0 +1,195 @@
+{
+  "kit": "cyan",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "FELT",
+      "controls": [
+        {
+          "param": "Model",
+          "widget": "switch"
+        },
+        {
+          "param": "Body",
+          "widget": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Hardness",
+          "widget": "knob"
+        },
+        {
+          "param": "Mechanics",
+          "widget": "fader"
+        },
+        {
+          "param": "Damper",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "String Beat",
+          "widget": "knob"
+        },
+        {
+          "param": "Stretch",
+          "widget": "knob"
+        },
+        {
+          "param": "Attack",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Bark",
+          "widget": "knob"
+        },
+        {
+          "param": "Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Vel Sens",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "WEAR",
+      "controls": [
+        {
+          "param": "Drift",
+          "widget": "knob"
+        },
+        {
+          "param": "Wow",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "Wow Rate",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Seed",
+          "widget": "knob"
+        },
+        {
+          "param": "Flutter",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Age",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MOTION",
+      "controls": [
+        {
+          "param": "Trem Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "Trem Pan",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Trem Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Trem Div",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Tremolo",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "PLAY",
+      "controls": [
+        {
+          "param": "Mode",
+          "widget": "switch"
+        },
+        {
+          "param": "Transpose",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Steal",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Bend",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "DICE",
+      "controls": [
+        {
+          "param": "Dice",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Dice Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        }
+      ]
+    }
+  ]
+}

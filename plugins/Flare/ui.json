@@ -1,0 +1,57 @@
+{
+  "kit": "mpc-red",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "FLARE",
+      "controls": [
+        { "param": "Drive", "widget": "knob" },
+        { "param": "Circuit", "widget": "knob", "overlay": "menu" },
+        { "param": "Tone", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Mix", "widget": "fader" },
+
+        { "param": "Bias", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Character", "widget": "knob" },
+        { "param": "Emphasis", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Output", "widget": "fader", "polarity": "bipolar" },
+
+        { "param": "Low Cut", "widget": "knob" },
+        { "param": "Band", "widget": "switch" },
+        { "param": "Crossover", "widget": "knob" },
+        { "param": "Auto Gain", "widget": "switch" },
+
+        { "param": "Feedback", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Fb Time", "widget": "knob" },
+        { "param": "Fb Tune", "widget": "switch" },
+        { "param": "Fb Note", "widget": "knob", "overlay": "menu" }
+      ]
+    },
+    {
+      "name": "MOTION",
+      "controls": [
+        { "param": "LFO Shape", "widget": "knob", "overlay": "menu" },
+        { "param": "LFO Sync", "widget": "switch" },
+        { "param": "LFO Rate", "widget": "knob" },
+        { "param": "LFO Div", "widget": "knob", "overlay": "menu" },
+
+        { "param": "LFO>Drive", "widget": "knob", "polarity": "bipolar" },
+        { "param": "LFO>Bias", "widget": "knob", "polarity": "bipolar" },
+        { "param": "LFO>Char", "widget": "knob", "polarity": "bipolar" },
+        { "param": "LFO>Tone", "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Env>Drive", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Env>Bias", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Env>Char", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Env>Tone", "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Env Time", "widget": "knob" },
+        { "param": "Stereo", "widget": "knob" },
+        { "param": "Dice", "widget": "switch" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

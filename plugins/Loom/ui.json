@@ -1,0 +1,93 @@
+{
+  "kit": "violet",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "ENGINES",
+      "controls": [
+        { "param": "Engine",   "widget": "switch" },
+        { "param": "Overdub",  "widget": "knob" },
+        { "param": "Stretch",  "widget": "knob" },
+        { "param": "Match",    "widget": "knob" },
+
+        { "param": "Phase",    "widget": "knob" },
+        { "param": "Wow",      "widget": "knob" },
+        { "param": "Scan",     "widget": "knob" },
+        { "param": "Fragment", "widget": "knob" },
+
+        { "param": "Wear",     "widget": "knob" },
+        { "param": "Flutter",  "widget": "knob" },
+        { "param": "Blur",     "widget": "knob" },
+        { "param": "Slice",    "widget": "switch" },
+
+        { "param": "Age",      "widget": "knob" },
+        { "param": "Reverse",  "widget": "switch" },
+        { "param": "Shimmer",  "widget": "knob" },
+        { "param": "Shuffle",  "widget": "knob" }
+      ]
+    },
+    {
+      "name": "SAMPLE",
+      "controls": [
+        { "param": "Browse", "widget": "knob" },
+        { "param": "Open",   "widget": "switch" },
+        { "param": "Back",   "widget": "switch" },
+        { "param": "Source", "widget": "knob", "overlay": "menu" },
+
+        { "param": "Start",      "widget": "knob" },
+        { "param": "End",        "widget": "knob" },
+        { "param": "Loop Start", "widget": "knob" },
+        { "param": "Loop End",   "widget": "knob" }
+      ]
+    },
+    {
+      "name": "PLAY",
+      "controls": [
+        { "param": "Transpose", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Mode",      "widget": "switch" },
+        { "param": "Cutoff",    "widget": "knob" },
+        { "param": "Attack",    "widget": "fader" },
+
+        { "param": "Tune",      "widget": "knob", "polarity": "bipolar" },
+        { "param": "Glide",     "widget": "knob" },
+        { "param": "Resonance", "widget": "knob" },
+        { "param": "Decay",     "widget": "fader" },
+
+        { "param": "Key Track", "widget": "switch" },
+        { "param": "Steal",     "widget": "knob", "overlay": "menu" },
+        { "param": "Filter",    "widget": "switch" },
+        { "param": "Sustain",   "widget": "fader" },
+
+        { "param": "Bend",      "widget": "knob" },
+        { "param": "Vel Sens",  "widget": "fader" },
+        { "param": "Env Amt",   "widget": "knob", "polarity": "bipolar" },
+        { "param": "Release",   "widget": "fader" }
+      ]
+    },
+    {
+      "name": "MOTION",
+      "controls": [
+        { "param": "LFO Sync",   "widget": "switch" },
+        { "param": "LFO>Pitch",  "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift",      "widget": "knob" },
+        { "param": "Dice",       "widget": "switch" },
+
+        { "param": "LFO Rate",   "widget": "knob", "visibleWhen": { "param": "LFO Sync", "choice": "Off" } },
+        { "param": "LFO>Cutoff", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Wander",     "widget": "knob" },
+        { "param": "Dice Mode",  "widget": "knob", "overlay": "menu" },
+
+        { "param": "LFO Div",    "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "LFO Sync", "choice": "On" } },
+        { "param": "LFO>Pos",    "widget": "knob", "polarity": "bipolar" },
+        { "param": "Width",      "widget": "knob" },
+        { "param": "Engine",     "widget": "switch" },
+
+        { "param": "LFO Shape",  "widget": "knob", "overlay": "menu" },
+        { "param": "Vel Sens",   "widget": "fader" },
+        { "param": "Output",     "widget": "fader" },
+        { "param": "Source",     "widget": "knob", "overlay": "menu" }
+      ]
+    }
+  ],
+  "style": { "background": "ff1a131c" }
+}

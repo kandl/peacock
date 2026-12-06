@@ -1,0 +1,33 @@
+{
+  "kit": "amber",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "TAPE",
+      "controls": [
+        { "param": "Drive", "widget": "knob" },
+        { "param": "Machine", "widget": "knob", "overlay": "menu" },
+        { "param": "Wow", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+
+        { "param": "Bias", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Head Bump", "widget": "knob" },
+        { "param": "Flutter", "widget": "knob" },
+        { "param": "Output", "widget": "fader", "polarity": "bipolar" },
+
+        { "param": "Auto Gain", "widget": "switch" },
+        { "param": "Tone", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Age", "widget": "knob" },
+        { "param": "Dice", "widget": "switch" },
+
+        "empty",
+        "empty",
+        { "param": "Hiss", "widget": "knob" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

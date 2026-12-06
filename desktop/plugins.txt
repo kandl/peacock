@@ -1,0 +1,36 @@
+# The plugins the desktop build makes, one per line:
+#   <Folder>  <VST3 sub-categories>  [hide=<parameter id>,...]
+# <Folder> is the plugin's folder under plugins/; the bundle takes the name in its plugin.json.
+# The sub-categories run up to hide= or the end of the line, so one may hold a space
+# (Fx|Pitch Shift).
+# hide= names MPC-only controls the desktop hides from the host (their parameters still exist,
+# so state and parameter order stay the MPC's). Display parameters (not automatable) are hidden
+# without being named here.
+Plume   Instrument|Sampler   hide=brws,open,back
+Orbit   Instrument|Synth
+Strata  Instrument|Synth
+Iris    Fx|Delay|Modulation
+Halo    Fx|Reverb
+Ferro   Fx|Distortion
+Cryo    Fx|Delay
+Pulse   Fx|Modulation
+Dust    Fx|Distortion
+Helix   Fx|Modulation|Delay
+Veil    Fx|Modulation
+Patina  Fx|Generator   hide=brws,open,back
+Shard   Fx|Delay
+Flint   Instrument|Drum
+Prism   Fx|Pitch Shift
+Flare   Fx|Distortion
+Tide    Fx|Filter
+Mirage  Instrument|Synth
+Loom    Instrument|Sampler   hide=brws,open,back
+Ember   Instrument|Synth
+Glass   Instrument|Synth
+Swarm   Fx|Modulation|Pitch Shift
+Relic   Fx|Delay
+Comet   Fx|Spatial
+Felt    Instrument|Piano
+Aura    Instrument|Synth
+Moire   Fx|Modulation
+Ripple  Fx|Delay

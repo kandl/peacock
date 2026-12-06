@@ -1,0 +1,46 @@
+{
+  "kit": "lime",
+  "pages": [
+    {
+      "name": "MUTATE",
+      "controls": [
+        { "param": "Mutation", "widget": "knob" },
+        { "param": "Repeats", "widget": "knob" },
+        { "param": "Grid", "widget": "switch", "overlay": "knob" },
+        { "param": "Mix", "widget": "fader" },
+
+        { "param": "Reverse", "widget": "knob" },
+        { "param": "Stop", "widget": "knob" },
+        { "param": "Smear", "widget": "knob" },
+        { "param": "Freeze", "widget": "switch" },
+
+        { "param": "Scatter", "widget": "knob" },
+        { "param": "Seed", "widget": "knob" },
+        { "param": "Edge", "widget": "knob" },
+        { "param": "Output", "widget": "fader" },
+
+        { "param": "Dice", "widget": "switch" },
+        { "param": "Dice Mode", "widget": "switch", "overlay": "menu" },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "SHAPE",
+      "controls": [
+        { "param": "Pitch", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Pitch Mode", "widget": "switch" },
+        { "param": "Drift", "widget": "knob" },
+        { "param": "Filter", "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Decay", "widget": "knob" },
+        { "param": "Gate", "widget": "knob" },
+        { "param": "Tone", "widget": "knob" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

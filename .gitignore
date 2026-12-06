@@ -1,0 +1,25 @@
+# SDK checkout (pinned commit in README; tools/bootstrap.sh re-creates it)
+vendor/
+# Build outputs
+plugins/*/build/
+build-vst3/
+build-desktop-ui/
+dist/
+dist-safe/
+dist-vst3-windows/
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Render harness outputs
+tools/render/render
+tools/render/render.exe
+renders/
+.DS_Store
+# Regenerable style-exploration strips (render_mockups.py rebuilds them); keep mockups and manifests.
+ui/explore/*/*.png
+!ui/explore/*/mockup.png
+!ui/explore/*/knob_preview.png
+# Skin generator staging and the flipped-state previews (rerun ui/peacock_skin.py)
+ui/.staging/
+ui/previews/alt/

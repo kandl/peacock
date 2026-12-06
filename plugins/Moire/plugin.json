@@ -1,0 +1,28 @@
+{
+  "name": "Moire",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PmOi",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Moire",
+  "knobs": [
+    { "parameter": 8, "label": "Depth" },
+    { "parameter": 10, "label": "Rate" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Feedback" },
+    { "parameter": 2, "label": "Mode" },
+    { "parameter": 4, "label": "Centre" }
+  ],
+  "file32": "VST/moire-arm32.so",
+  "file64": "VST/moire-arm64.so",
+  "description": "Phaser, flanger and through-zero tape flange whose sweep drifts: notches that never quite repeat, a comb that pulls a break through zero, and a phaser that climbs forever.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Pulse",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PpLs",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Pulse",
+  "knobs": [
+    { "parameter": 1, "label": "Depth" },
+    { "parameter": 2, "label": "Rate" },
+    { "parameter": 5, "label": "Shape" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Gate Len" },
+    { "parameter": 4, "label": "Swing" },
+    { "parameter": 7, "label": "Mode" }
+  ],
+  "file32": "VST/pulse-arm32.so",
+  "file64": "VST/pulse-arm64.so",
+  "description": "Tremolo and trance gate: a 32-step pattern that shapes volume or a low-pass gate, with swing, ducking, a dynamics follower and four stereo modes.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

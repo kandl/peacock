@@ -1,0 +1,28 @@
+{
+  "name": "Ripple",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PrPp",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Ripple",
+  "knobs": [
+    { "parameter": 4, "label": "Time" },
+    { "parameter": 6, "label": "Spread" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 9, "label": "Feedback" },
+    { "parameter": 5, "label": "Shape" },
+    { "parameter": 12, "label": "Climb" }
+  ],
+  "file32": "VST/ripple-arm32.so",
+  "file64": "VST/ripple-arm64.so",
+  "description": "Spectral delay: splits the sound into 24 bands that each echo at their own time, so a hit falls apart into a falling streak, a scatter of sparks or an arpeggio of its own partials, while every band drifts and each repeat can climb in pitch, dull or smear.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

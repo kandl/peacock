@@ -1,0 +1,379 @@
+{
+  "direction": "B. Neon vector HUD",
+  "palette": {
+    "void": "ff040507",
+    "lift": "ff0b0e13",
+    "line": "ffffffff",
+    "accent": "ffff5a1f",
+    "accent_hot": "ffffb08a",
+    "dim": "ff6c7684",
+    "name": "ff8f99a8",
+    "value": "ffffffff"
+  },
+  "labels": {
+    "name": {
+      "version": 1,
+      "font": {
+        "version": 1,
+        "name": "Roboto",
+        "style": "Bold",
+        "height": 19
+      },
+      "colour": "ff8f99a8",
+      "justification": "left verticallyCentred",
+      "case": "Upper Case"
+    },
+    "value": {
+      "version": 1,
+      "font": {
+        "version": 1,
+        "name": "Roboto",
+        "style": "Light",
+        "height": 40
+      },
+      "colour": "ffffffff",
+      "justification": "left verticallyCentred",
+      "case": "Original"
+    },
+    "source": {
+      "version": 1,
+      "font": {
+        "version": 1,
+        "name": "Roboto",
+        "style": "Light",
+        "height": 44
+      },
+      "colour": "ffffffff",
+      "justification": "left verticallyCentred",
+      "case": "Original"
+    }
+  },
+  "bakedFonts": {
+    "wordmark": "Orbitron Bold 34, tracking 8",
+    "HUD micro text": "Share Tech Mono 11-13",
+    "captions": "Rajdhani SemiBold 14, tracking 3"
+  },
+  "focusWidget": {
+    "backgroundColour": "14ff5a1f",
+    "outlineColour": "ccff5a1f"
+  },
+  "qlinkBoundsData": [
+    "12 6 270 616",
+    "286 6 270 616"
+  ],
+  "assets": {
+    "bg.png": {
+      "size": [
+        1280,
+        628
+      ],
+      "frames": 1,
+      "frameSize": [
+        1280,
+        628
+      ],
+      "widget": "Image Regular",
+      "binds": null,
+      "bounds": [
+        0,
+        0,
+        1280,
+        628
+      ],
+      "decodedMB": 3.1,
+      "fileKB": 561.0
+    },
+    "knob_uni.png": {
+      "size": [
+        120,
+        15240
+      ],
+      "frames": 127,
+      "frameSize": [
+        120,
+        120
+      ],
+      "widget": "Knob FilmStrip",
+      "binds": "control parameter",
+      "bounds": [
+        120,
+        120
+      ],
+      "decodedMB": 7.0,
+      "fileKB": 1042.2
+    },
+    "knob_bi.png": {
+      "size": [
+        120,
+        15240
+      ],
+      "frames": 127,
+      "frameSize": [
+        120,
+        120
+      ],
+      "widget": "Knob FilmStrip",
+      "binds": "control parameter",
+      "bounds": [
+        120,
+        120
+      ],
+      "decodedMB": 7.0,
+      "fileKB": 862.7
+    },
+    "btn_win_smooth_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 0/4",
+      "binds": "Window",
+      "bounds": [
+        596,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.7
+    },
+    "btn_win_smooth_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 0/4",
+      "binds": "Window",
+      "bounds": [
+        596,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 1.5
+    },
+    "btn_win_soft_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 1/4",
+      "binds": "Window",
+      "bounds": [
+        674,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.4
+    },
+    "btn_win_soft_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 1/4",
+      "binds": "Window",
+      "bounds": [
+        674,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 1.3
+    },
+    "btn_win_perc_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 2/4",
+      "binds": "Window",
+      "bounds": [
+        752,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.4
+    },
+    "btn_win_perc_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 2/4",
+      "binds": "Window",
+      "bounds": [
+        752,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 1.3
+    },
+    "btn_win_gate_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 3/4",
+      "binds": "Window",
+      "bounds": [
+        830,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.3
+    },
+    "btn_win_gate_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 3/4",
+      "binds": "Window",
+      "bounds": [
+        830,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 1.1
+    },
+    "wave_src.png": {
+      "size": [
+        640,
+        1680
+      ],
+      "frames": 12,
+      "frameSize": [
+        640,
+        140
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Source",
+      "bounds": [
+        596,
+        104,
+        640,
+        140
+      ],
+      "decodedMB": 4.1,
+      "fileKB": 98.7
+    },
+    "viz_pos.png": {
+      "size": [
+        640,
+        8960
+      ],
+      "frames": 64,
+      "frameSize": [
+        640,
+        140
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Viz Pos",
+      "bounds": [
+        596,
+        104,
+        640,
+        140
+      ],
+      "decodedMB": 21.9,
+      "fileKB": 160.7
+    },
+    "viz_grains.png": {
+      "size": [
+        340,
+        10880
+      ],
+      "frames": 32,
+      "frameSize": [
+        340,
+        340
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Viz Grains",
+      "bounds": [
+        906,
+        262,
+        340,
+        340
+      ],
+      "decodedMB": 14.1,
+      "fileKB": 860.5
+    },
+    "viz_level.png": {
+      "size": [
+        304,
+        896
+      ],
+      "frames": 32,
+      "frameSize": [
+        304,
+        28
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Viz Level",
+      "bounds": [
+        596,
+        426,
+        304,
+        28
+      ],
+      "decodedMB": 1.0,
+      "fileKB": 127.7
+    }
+  },
+  "decodedMBTotal": 58.2,
+  "labelWarnings": []
+}

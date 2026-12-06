@@ -1,0 +1,70 @@
+{
+  "kit": "violet",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "GRAIN",
+      "controls": [
+        { "param": "Source",    "widget": "knob", "overlay": "menu" },
+        { "param": "Size",      "widget": "knob" },
+        { "param": "Transpose", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Reverse",   "widget": "fader" },
+
+        { "param": "Position",  "widget": "knob" },
+        { "param": "Density",   "widget": "knob" },
+        { "param": "Pitch Rnd", "widget": "knob" },
+        { "param": "Key Track", "widget": "switch" },
+
+        { "param": "Scan",      "widget": "knob", "polarity": "bipolar" },
+        { "param": "Spray",     "widget": "knob" },
+        { "param": "Shift Int", "widget": "knob", "overlay": "menu" },
+        { "param": "Vel Sens",  "widget": "fader" },
+
+        { "param": "Window",    "widget": "switch" },
+        { "param": "Spread",    "widget": "fader" },
+        { "param": "Shift Amt", "widget": "fader" },
+        { "param": "Output",    "widget": "fader" }
+      ]
+    },
+    {
+      "name": "SAMPLE",
+      "controls": [
+        { "param": "Browse", "widget": "knob" },
+        { "param": "Open",   "widget": "switch" },
+        { "param": "Back",   "widget": "switch" },
+        { "param": "Source", "widget": "knob", "overlay": "menu" },
+
+        { "param": "Start",      "widget": "knob" },
+        { "param": "End",        "widget": "knob" },
+        { "param": "Loop Start", "widget": "knob" },
+        { "param": "Loop End",   "widget": "knob" },
+        { "param": "Steal",      "widget": "knob", "overlay": "menu" }
+      ]
+    },
+    {
+      "name": "SHAPE",
+      "controls": [
+        { "param": "Attack",     "widget": "fader" },
+        { "param": "Cutoff",     "widget": "knob" },
+        { "param": "LFO Sync",   "widget": "switch" },
+        { "param": "LFO>Pos",    "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Decay",      "widget": "fader" },
+        { "param": "Resonance",  "widget": "knob" },
+        { "param": "LFO Rate",   "widget": "knob", "visibleWhen": { "param": "LFO Sync", "choice": "Off" } },
+        { "param": "LFO>Cutoff", "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Sustain",    "widget": "fader" },
+        { "param": "Filter",     "widget": "switch" },
+        { "param": "LFO Div",    "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "LFO Sync", "choice": "On" } },
+        { "param": "LFO>Size",   "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Release",    "widget": "fader" },
+        { "param": "Env Amt",    "widget": "knob", "polarity": "bipolar" },
+        { "param": "LFO Shape",  "widget": "knob", "overlay": "menu" },
+        { "param": "Drift",      "widget": "knob" }
+      ]
+    }
+  ],
+  "style": { "background": "ff17151c" }
+}

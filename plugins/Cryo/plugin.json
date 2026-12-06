@@ -1,0 +1,28 @@
+{
+  "name": "Cryo",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PBEE",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Cryo",
+  "knobs": [
+    { "parameter": 4, "label": "Division" },
+    { "parameter": 5, "label": "Feedback" },
+    { "parameter": 6, "label": "Freeze" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 7, "label": "Slice" },
+    { "parameter": 9, "label": "Pitch" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "file32": "VST/cryo-arm32.so",
+  "file64": "VST/cryo-arm64.so",
+  "description": "Freeze delay: a tempo delay with tape, lo-fi and pitched repeats that can freeze its last period into a loop, slice it and play it at other speeds or backwards.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

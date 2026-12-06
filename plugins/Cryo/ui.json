@@ -1,0 +1,32 @@
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "name": "CRYO",
+      "controls": [
+        { "param": "Division", "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "Sync", "choice": "On" } },
+        { "param": "Freeze", "widget": "switch" },
+        { "param": "Character", "widget": "switch" },
+        { "param": "Mix", "widget": "fader" },
+
+        { "param": "Time", "widget": "knob", "visibleWhen": { "param": "Sync", "choice": "Off" } },
+        { "param": "Slice", "widget": "knob", "overlay": "menu" },
+        { "param": "Tone", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Output", "widget": "fader" },
+
+        { "param": "Feedback", "widget": "knob" },
+        { "param": "Speed", "widget": "knob", "overlay": "menu" },
+        { "param": "Diffuse", "widget": "knob" },
+        { "param": "Ping Pong", "widget": "switch" },
+
+        { "param": "Sync", "widget": "switch" },
+        { "param": "Pitch", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Reverse", "widget": "switch" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

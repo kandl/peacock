@@ -1,0 +1,28 @@
+{
+  "name": "Flare",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PfLa",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Flare",
+  "knobs": [
+    { "parameter": 1, "label": "Drive" },
+    { "parameter": 8, "label": "Tone" },
+    { "parameter": 2, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Circuit" },
+    { "parameter": 4, "label": "Bias" },
+    { "parameter": 5, "label": "Char" }
+  ],
+  "file32": "VST/flare-arm32.so",
+  "file64": "VST/flare-arm64.so",
+  "description": "Creative distortion: six oversampled circuits from warm tube to gated fuzz, wavefolder, octave rectifier, signal-driven shred and slewing op-amp, moved by an LFO and an envelope, with a feedback loop that rings.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

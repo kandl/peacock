@@ -1,0 +1,533 @@
+{
+  "kit": "cyan",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "ORBIT",
+      "controls": [
+        {
+          "param": "Algorithm",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Drift",
+          "widget": "knob"
+        },
+        {
+          "param": "Index",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Transpose",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Spread",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Bend",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "OP A",
+      "controls": [
+        {
+          "param": "Ratio A",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Attack A",
+          "widget": "fader"
+        },
+        {
+          "param": "Mode A",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Fine A",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Decay A",
+          "widget": "fader"
+        },
+        {
+          "param": "Vel Sens A",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Level A",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain A",
+          "widget": "fader"
+        },
+        {
+          "param": "Key Scale A",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Wave A",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Release A",
+          "widget": "fader"
+        },
+        {
+          "param": "Pan A",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "OP B",
+      "controls": [
+        {
+          "param": "Ratio B",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Attack B",
+          "widget": "fader"
+        },
+        {
+          "param": "Mode B",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Fine B",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Decay B",
+          "widget": "fader"
+        },
+        {
+          "param": "Vel Sens B",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Level B",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain B",
+          "widget": "fader"
+        },
+        {
+          "param": "Key Scale B",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Wave B",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Release B",
+          "widget": "fader"
+        },
+        {
+          "param": "Pan B",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "OP C",
+      "controls": [
+        {
+          "param": "Ratio C",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Attack C",
+          "widget": "fader"
+        },
+        {
+          "param": "Mode C",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Fine C",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Decay C",
+          "widget": "fader"
+        },
+        {
+          "param": "Vel Sens C",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Level C",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain C",
+          "widget": "fader"
+        },
+        {
+          "param": "Key Scale C",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Wave C",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Release C",
+          "widget": "fader"
+        },
+        {
+          "param": "Pan C",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "OP D",
+      "controls": [
+        {
+          "param": "Ratio D",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Attack D",
+          "widget": "fader"
+        },
+        {
+          "param": "Mode D",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Fine D",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Decay D",
+          "widget": "fader"
+        },
+        {
+          "param": "Vel Sens D",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Level D",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain D",
+          "widget": "fader"
+        },
+        {
+          "param": "Key Scale D",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Wave D",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Release D",
+          "widget": "fader"
+        },
+        {
+          "param": "Pan D",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "LFO",
+      "controls": [
+        {
+          "param": "LFO1 Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "LFO2 Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "Mod Attack",
+          "widget": "fader"
+        },
+        "empty",
+        {
+          "param": "LFO1 Rate",
+          "widget": "knob",
+          "visibleWhen": {
+            "param": "LFO1 Sync",
+            "choice": "Off"
+          }
+        },
+        {
+          "param": "LFO2 Rate",
+          "widget": "knob",
+          "visibleWhen": {
+            "param": "LFO2 Sync",
+            "choice": "Off"
+          }
+        },
+        {
+          "param": "Mod Decay",
+          "widget": "fader"
+        },
+        "empty",
+        {
+          "param": "LFO1 Div",
+          "widget": "knob",
+          "overlay": "menu",
+          "visibleWhen": {
+            "param": "LFO1 Sync",
+            "choice": "On"
+          }
+        },
+        {
+          "param": "LFO2 Div",
+          "widget": "knob",
+          "overlay": "menu",
+          "visibleWhen": {
+            "param": "LFO2 Sync",
+            "choice": "On"
+          }
+        },
+        {
+          "param": "Mod Sustain",
+          "widget": "fader"
+        },
+        "empty",
+        {
+          "param": "LFO1 Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO2 Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod Release",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "MOD 1-4",
+      "controls": [
+        {
+          "param": "Mod 1 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 1 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 1 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Mod 2 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 2 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 2 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Mod 3 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 3 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 3 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Mod 4 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 4 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 4 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "MOD 5-8",
+      "controls": [
+        {
+          "param": "Mod 5 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 5 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 5 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Mod 6 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 6 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 6 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Mod 7 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 7 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 7 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Mod 8 Src",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 8 Dst",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod 8 Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    }
+  ]
+}

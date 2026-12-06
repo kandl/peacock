@@ -1,0 +1,17 @@
+{
+  "name": "Loom",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PlOm",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/loom-arm32.so",
+  "file64": "VST/loom-arm64.so",
+  "description": "Loom: an eight-voice sampler that weaves one sample (eight bundled sources or your own WAVs) into sound through three engines, Tape loops that drift and wear, a spectral Smear and a Mosaic rebuilt from its own fragments.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

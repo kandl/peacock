@@ -1,0 +1,28 @@
+{
+  "name": "Tide",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PtDe",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Tide",
+  "knobs": [
+    { "parameter": 6, "label": "Cutoff" },
+    { "parameter": 7, "label": "Reso" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 18, "label": "LFO" },
+    { "parameter": 24, "label": "Follow" },
+    { "parameter": 5, "label": "Type" }
+  ],
+  "file32": "VST/tide-arm32.so",
+  "file64": "VST/tide-arm64.so",
+  "description": "Moving filter: two resonant analog-modelled filters in series, parallel or stereo, swept by a tempo-locked LFO, an envelope follower and a slow drift, spread across the stereo field.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

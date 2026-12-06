@@ -1,0 +1,216 @@
+{
+  "kit": "cyan",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "SPECTRUM",
+      "controls": [
+        {
+          "param": "Spec A",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Spec B",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Morph",
+          "widget": "knob"
+        },
+        {
+          "param": "Seed",
+          "widget": "knob"
+        },
+        {
+          "param": "Tilt",
+          "widget": "knob"
+        },
+        {
+          "param": "Odd/Even",
+          "widget": "knob"
+        },
+        {
+          "param": "Stretch",
+          "widget": "knob"
+        },
+        {
+          "param": "Partials",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Emphasis",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise",
+          "widget": "fader"
+        },
+        {
+          "param": "Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "LIFE",
+      "controls": [
+        {
+          "param": "Drift",
+          "widget": "knob"
+        },
+        {
+          "param": "Drift Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Shimmer",
+          "widget": "knob"
+        },
+        {
+          "param": "Shim Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Bloom",
+          "widget": "knob"
+        },
+        {
+          "param": "Damping",
+          "widget": "knob"
+        },
+        {
+          "param": "Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Sustain",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Env>Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Env>Emph",
+          "widget": "knob"
+        },
+        {
+          "param": "Env>Morph",
+          "widget": "knob"
+        },
+        {
+          "param": "Vel Sens",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "PLAY",
+      "controls": [
+        {
+          "param": "LFO Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "LFO Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Div",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO>Morph",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Pitch",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Mode",
+          "widget": "switch"
+        },
+        {
+          "param": "Steal",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Bend",
+          "widget": "knob"
+        },
+        {
+          "param": "Transpose",
+          "widget": "knob"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Dice",
+          "widget": "switch"
+        },
+        {
+          "param": "Dice Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        }
+      ]
+    }
+  ]
+}

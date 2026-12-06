@@ -1,0 +1,17 @@
+{
+  "name": "Glass",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PgLs",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/glass-arm32.so",
+  "file64": "VST/glass-arm64.so",
+  "description": "Glass: an eight-voice physical-modelling synth that strikes, plucks, bows and blows sixteen-partial bodies of skin, wood, stone, glass, metal and bell, with drifting, beating partials and a tube resonator.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mirage",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PmRg",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/mirage-arm32.so",
+  "file64": "VST/mirage-arm64.so",
+  "description": "Mirage: an eight-voice analog polysynth whose soul is instability. Two oscillators with sync and poly mod, ladder and SVF filters, unison, drifting voice cards, tape wobble and a BBD ensemble.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

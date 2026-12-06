@@ -1,0 +1,17 @@
+{
+  "name": "Felt",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PfEt",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/felt-arm32.so",
+  "file64": "VST/felt-arm64.so",
+  "description": "Felt: a sixteen-voice synthesised piano - felt hammers, electric tines, reeds and toy rods - with per-key detune, per-voice drift, tape wow and flutter, and age.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

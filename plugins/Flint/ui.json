@@ -1,0 +1,398 @@
+{
+  "kit": "lime",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "KICK",
+      "controls": [
+        {
+          "param": "Kick Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Kick Punch",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Kick Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Kick Vary",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Kick Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Kick Level",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Kick Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "Kick Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "SNARE",
+      "controls": [
+        {
+          "param": "Snare Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Snare Snap",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Snare Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Snare Vary",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Snare Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Snare Level",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Snare Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "Snare Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "CLAP",
+      "controls": [
+        {
+          "param": "Clap Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Clap Spread",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Clap Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Clap Vary",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Clap Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Clap Level",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Clap Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "Clap Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "HATS",
+      "controls": [
+        {
+          "param": "C.Hat Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "C.Hat Metal",
+          "widget": "knob"
+        },
+        {
+          "param": "O.Hat Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "O.Hat Metal",
+          "widget": "knob"
+        },
+        {
+          "param": "C.Hat Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "C.Hat Vary",
+          "widget": "knob"
+        },
+        {
+          "param": "O.Hat Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "O.Hat Vary",
+          "widget": "knob"
+        },
+        {
+          "param": "C.Hat Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "C.Hat Level",
+          "widget": "fader"
+        },
+        {
+          "param": "O.Hat Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "O.Hat Level",
+          "widget": "fader"
+        },
+        {
+          "param": "C.Hat Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "C.Hat Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "O.Hat Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "O.Hat Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "TOMS",
+      "controls": [
+        {
+          "param": "L.Tom Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "L.Tom Bend",
+          "widget": "knob"
+        },
+        {
+          "param": "H.Tom Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "H.Tom Bend",
+          "widget": "knob"
+        },
+        {
+          "param": "L.Tom Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "L.Tom Vary",
+          "widget": "knob"
+        },
+        {
+          "param": "H.Tom Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "H.Tom Vary",
+          "widget": "knob"
+        },
+        {
+          "param": "L.Tom Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "L.Tom Level",
+          "widget": "fader"
+        },
+        {
+          "param": "H.Tom Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "H.Tom Level",
+          "widget": "fader"
+        },
+        {
+          "param": "L.Tom Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "L.Tom Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "H.Tom Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "H.Tom Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "PERC",
+      "controls": [
+        {
+          "param": "Perc Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Perc Ring",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Perc Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Perc Vary",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Perc Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Perc Level",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Perc Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "Perc Pan",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "KIT",
+      "controls": [
+        {
+          "param": "Drift",
+          "widget": "knob"
+        },
+        {
+          "param": "Vel Sens",
+          "widget": "knob"
+        },
+        {
+          "param": "Dice",
+          "widget": "switch"
+        },
+        "empty",
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Hat Choke",
+          "widget": "switch"
+        },
+        {
+          "param": "Dice Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Routing",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        "empty",
+        "empty",
+        "empty"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "kit": "violet",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "OSC",
+      "controls": [
+        {
+          "param": "Wave 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Wave 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Wave 3",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Octave 1",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Octave 2",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Octave 3",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Semi 1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Semi 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Semi 3",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Fine 1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Fine 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Fine 3",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty"
+      ]
+    },
+    {
+      "name": "MOD",
+      "controls": [
+        {
+          "param": "Osc3 Lo",
+          "widget": "switch"
+        },
+        {
+          "param": "Sync 2>1",
+          "widget": "switch"
+        },
+        {
+          "param": "Wheel Dest",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Osc3 Key",
+          "widget": "switch"
+        },
+        {
+          "param": "Env>Pitch 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Wheel Amt",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Osc3>Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "FM 3>1",
+          "widget": "knob"
+        },
+        {
+          "param": "Bend",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Osc3>Cutoff",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Osc3>Wave",
+          "widget": "knob"
+        },
+        {
+          "param": "Vel Sens",
+          "widget": "knob"
+        },
+        "empty"
+      ]
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Level 1",
+          "widget": "fader"
+        },
+        {
+          "param": "PW 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Level 2",
+          "widget": "fader"
+        },
+        {
+          "param": "PW 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Level 3",
+          "widget": "fader"
+        },
+        {
+          "param": "PW 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Noise",
+          "widget": "fader"
+        },
+        {
+          "param": "Noise Color",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        "empty"
+      ]
+    },
+    {
+      "name": "FILTER",
+      "controls": [
+        {
+          "param": "Filter",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Env Amt",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "F Attack",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Key Track",
+          "widget": "knob"
+        },
+        {
+          "param": "F Decay",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Vel>Filter",
+          "widget": "knob"
+        },
+        {
+          "param": "F Sustain",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Accent",
+          "widget": "knob"
+        },
+        {
+          "param": "F Release",
+          "widget": "knob"
+        },
+        "empty"
+      ]
+    },
+    {
+      "name": "AMP",
+      "controls": [
+        {
+          "param": "Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Legato",
+          "widget": "switch"
+        },
+        {
+          "param": "Vel Sens",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Priority",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Accent",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Sustain",
+          "widget": "knob"
+        },
+        {
+          "param": "Glide",
+          "widget": "knob"
+        },
+        {
+          "param": "Accent Vel",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Glide Auto",
+          "widget": "switch"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        "empty"
+      ]
+    },
+    {
+      "name": "MOTION",
+      "controls": [
+        {
+          "param": "LFO Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "LFO>Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "Drift",
+          "widget": "knob"
+        },
+        {
+          "param": "Dice",
+          "widget": "switch"
+        },
+        {
+          "param": "LFO Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Cutoff",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Detune",
+          "widget": "knob"
+        },
+        {
+          "param": "Dice Mode",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO Div",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO>PW",
+          "widget": "knob"
+        },
+        {
+          "param": "Wobble",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "LFO Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty",
+        {
+          "param": "Wobble Rate",
+          "widget": "knob"
+        },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1a1210"
+  }
+}

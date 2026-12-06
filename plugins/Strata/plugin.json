@@ -1,0 +1,17 @@
+{
+  "name": "Strata",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PsTr",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/strata-arm32.so",
+  "file64": "VST/strata-arm64.so",
+  "description": "Strata: an eight-voice wavetable synth. Three oscillators morph through sixteen generated tables with four warp modes, plus sub, noise, unison, a drive filter and an eight-slot mod matrix.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

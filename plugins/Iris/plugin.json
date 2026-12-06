@@ -1,0 +1,28 @@
+{
+  "name": "Iris",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Pgqe",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Iris",
+  "knobs": [
+    { "parameter": 3, "label": "Size" },
+    { "parameter": 6, "label": "Pitch" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Spray" },
+    { "parameter": 12, "label": "Feedback" },
+    { "parameter": 13, "label": "Freeze" }
+  ],
+  "file32": "VST/iris-arm32.so",
+  "file64": "VST/iris-arm64.so",
+  "description": "Iris: a live granular effect. Grains from the last 8 seconds of the track, pitched, reversed, sprayed and fed back, with freeze and a tempo grid.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

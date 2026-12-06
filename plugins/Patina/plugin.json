@@ -1,0 +1,28 @@
+{
+  "name": "Patina",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PpTn",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Patina",
+  "knobs": [
+    { "parameter": 3, "label": "Amount" },
+    { "parameter": 5, "label": "Fall" },
+    { "parameter": 1, "label": "Texture" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 8, "label": "Pitch" },
+    { "parameter": 14, "label": "High Cut" },
+    { "parameter": 15, "label": "Match" }
+  ],
+  "file32": "VST/patina-arm32.so",
+  "file64": "VST/patina-arm64.so",
+  "description": "Patina: the input's dynamics play a layer of texture (rain, crackle, foley, machines or your own WAV) that never loops audibly, can take on the input's tone, and drifts.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

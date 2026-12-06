@@ -1,0 +1,384 @@
+{
+  "direction": "A. Iridescent glass",
+  "palette": {
+    "navy_top": "ff070c22",
+    "navy_bottom": "ff03060f",
+    "ink": "ff0c1636",
+    "ink_hi": "ff1d2c5c",
+    "cobalt": "ff2f6bff",
+    "teal": "ff19d3c5",
+    "emerald": "ff1fd08a",
+    "gold": "ffe8b74a",
+    "violet": "ff9a6bff",
+    "caption": "ff7f90bf",
+    "name": "ffa3b4dc",
+    "value": "fff3f7ff",
+    "track": "1effffff"
+  },
+  "labels": {
+    "name": {
+      "version": 1,
+      "font": {
+        "version": 1,
+        "name": "Titillium Web",
+        "style": "SemiBold",
+        "height": 24
+      },
+      "colour": "ffa3b4dc",
+      "justification": "left verticallyCentred",
+      "case": "Upper Case"
+    },
+    "value": {
+      "version": 1,
+      "font": {
+        "version": 1,
+        "name": "Titillium Web",
+        "style": "Light",
+        "height": 42
+      },
+      "colour": "fff3f7ff",
+      "justification": "left verticallyCentred",
+      "case": "Original"
+    },
+    "source": {
+      "version": 1,
+      "font": {
+        "version": 1,
+        "name": "Titillium Web",
+        "style": "Light",
+        "height": 46
+      },
+      "colour": "fff3f7ff",
+      "justification": "left verticallyCentred",
+      "case": "Original"
+    }
+  },
+  "bakedFonts": {
+    "wordmark": "Michroma 40, tracking 9",
+    "brand/captions": "Michroma 11-12, tracking 5",
+    "button captions": "Space Grotesk Medium 11"
+  },
+  "focusWidget": {
+    "backgroundColour": "0f19d3c5",
+    "outlineColour": "9919d3c5"
+  },
+  "qlinkBoundsData": [
+    "12 6 270 616",
+    "286 6 270 616"
+  ],
+  "assets": {
+    "bg.png": {
+      "size": [
+        1280,
+        628
+      ],
+      "frames": 1,
+      "frameSize": [
+        1280,
+        628
+      ],
+      "widget": "Image Regular",
+      "binds": null,
+      "bounds": [
+        0,
+        0,
+        1280,
+        628
+      ],
+      "decodedMB": 3.1,
+      "fileKB": 844.7
+    },
+    "knob_uni.png": {
+      "size": [
+        120,
+        15240
+      ],
+      "frames": 127,
+      "frameSize": [
+        120,
+        120
+      ],
+      "widget": "Knob FilmStrip",
+      "binds": "control parameter",
+      "bounds": [
+        120,
+        120
+      ],
+      "decodedMB": 7.0,
+      "fileKB": 2033.5
+    },
+    "knob_bi.png": {
+      "size": [
+        120,
+        15240
+      ],
+      "frames": 127,
+      "frameSize": [
+        120,
+        120
+      ],
+      "widget": "Knob FilmStrip",
+      "binds": "control parameter",
+      "bounds": [
+        120,
+        120
+      ],
+      "decodedMB": 7.0,
+      "fileKB": 1844.7
+    },
+    "btn_win_smooth_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 0/4",
+      "binds": "Window",
+      "bounds": [
+        596,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 6.7
+    },
+    "btn_win_smooth_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 0/4",
+      "binds": "Window",
+      "bounds": [
+        596,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 3.3
+    },
+    "btn_win_soft_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 1/4",
+      "binds": "Window",
+      "bounds": [
+        674,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 6.3
+    },
+    "btn_win_soft_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 1/4",
+      "binds": "Window",
+      "bounds": [
+        674,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.8
+    },
+    "btn_win_perc_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 2/4",
+      "binds": "Window",
+      "bounds": [
+        752,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 6.3
+    },
+    "btn_win_perc_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 2/4",
+      "binds": "Window",
+      "bounds": [
+        752,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.9
+    },
+    "btn_win_gate_on.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 3/4",
+      "binds": "Window",
+      "bounds": [
+        830,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 6.0
+    },
+    "btn_win_gate_off.png": {
+      "size": [
+        70,
+        66
+      ],
+      "frames": 1,
+      "frameSize": [
+        70,
+        66
+      ],
+      "widget": "Button radio 3/4",
+      "binds": "Window",
+      "bounds": [
+        830,
+        306,
+        70,
+        66
+      ],
+      "decodedMB": 0.0,
+      "fileKB": 2.7
+    },
+    "wave_src.png": {
+      "size": [
+        640,
+        1680
+      ],
+      "frames": 12,
+      "frameSize": [
+        640,
+        140
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Source",
+      "bounds": [
+        596,
+        104,
+        640,
+        140
+      ],
+      "decodedMB": 4.1,
+      "fileKB": 660.0
+    },
+    "viz_pos.png": {
+      "size": [
+        640,
+        8960
+      ],
+      "frames": 64,
+      "frameSize": [
+        640,
+        140
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Viz Pos",
+      "bounds": [
+        596,
+        104,
+        640,
+        140
+      ],
+      "decodedMB": 21.9,
+      "fileKB": 224.0
+    },
+    "viz_grains.png": {
+      "size": [
+        340,
+        10880
+      ],
+      "frames": 32,
+      "frameSize": [
+        340,
+        340
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Viz Grains",
+      "bounds": [
+        906,
+        262,
+        340,
+        340
+      ],
+      "decodedMB": 14.1,
+      "fileKB": 3800.8
+    },
+    "viz_level.png": {
+      "size": [
+        304,
+        896
+      ],
+      "frames": 32,
+      "frameSize": [
+        304,
+        28
+      ],
+      "widget": "Image FilmStrip",
+      "binds": "Viz Level",
+      "bounds": [
+        596,
+        426,
+        304,
+        28
+      ],
+      "decodedMB": 1.0,
+      "fileKB": 134.7
+    }
+  },
+  "decodedMBTotal": 58.2,
+  "labelWarnings": []
+}

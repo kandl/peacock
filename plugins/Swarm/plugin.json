@@ -1,0 +1,28 @@
+{
+  "name": "Swarm",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PsWm",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Swarm",
+  "knobs": [
+    { "parameter": 3, "label": "Detune" },
+    { "parameter": 7, "label": "Drift" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 2, "label": "Voices" },
+    { "parameter": 4, "label": "Smear" },
+    { "parameter": 13, "label": "Feedback" }
+  ],
+  "file32": "VST/swarm-arm32.so",
+  "file64": "VST/swarm-arm64.so",
+  "description": "Detune cloud: up to sixteen truly pitch-shifted copies of the sound that beat against each other and drift on their own, from a subtle thickening to a seasick choir.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

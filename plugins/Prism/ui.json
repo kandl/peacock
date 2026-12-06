@@ -1,0 +1,39 @@
+{
+  "kit": "mono",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "PRISM",
+      "controls": [
+        { "param": "Blur",      "widget": "knob", "visibleWhen": { "param": "Blur Sync", "choice": "Off" } },
+        { "param": "Pitch",     "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift Rate", "widget": "knob" },
+        { "param": "Mix",       "widget": "fader" },
+
+        { "param": "Freeze",    "widget": "switch" },
+        { "param": "Shift",     "widget": "knob", "polarity": "bipolar" },
+        { "param": "Spread",    "widget": "knob" },
+        { "param": "Tilt",      "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Drift",     "widget": "knob" },
+        { "param": "Stretch",   "widget": "knob", "polarity": "bipolar" },
+        { "param": "Swell",     "widget": "knob" },
+        { "param": "Feedback",  "widget": "knob" },
+
+        { "param": "Retrig",    "widget": "knob", "overlay": "menu" },
+        { "param": "Thin",      "widget": "knob" },
+        { "param": "Blur Sync", "widget": "switch" },
+        { "param": "Output",    "widget": "fader" }
+      ]
+    },
+    {
+      "name": "TEMPO",
+      "controls": [
+        { "param": "Blur Div",  "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "Blur Sync", "choice": "On" } },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" },
+        { "param": "Dice",      "widget": "switch" }
+      ]
+    }
+  ],
+  "style": { "background": "ff0e1120" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Ferro",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PlnB",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Ferro",
+  "knobs": [
+    { "parameter": 1, "label": "Drive" },
+    { "parameter": 5, "label": "Wow" },
+    { "parameter": 8, "label": "Age" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 9, "label": "Tone" },
+    { "parameter": 3, "label": "Machine" },
+    { "parameter": 2, "label": "Mix" }
+  ],
+  "file32": "VST/ferro-arm32.so",
+  "file64": "VST/ferro-arm64.so",
+  "description": "Tape machine: oversampled tape saturation with bias, head bump, wow and flutter, hiss and age, on five machines from 30 IPS to VHS.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

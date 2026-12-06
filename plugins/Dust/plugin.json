@@ -1,0 +1,28 @@
+{
+  "name": "Dust",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PdSt",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Dust",
+  "knobs": [
+    { "parameter": 2, "label": "Bits" },
+    { "parameter": 3, "label": "Rate" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 9, "label": "Crackle" },
+    { "parameter": 11, "label": "Wobble" },
+    { "parameter": 5, "label": "Drive" }
+  ],
+  "file32": "VST/dust-arm32.so",
+  "file64": "VST/dust-arm64.so",
+  "description": "Lo-fi sampler: bit and rate reduction with switchable aliasing, clock jitter and mu-law companding, a reconstruction filter, and vinyl crackle, noise and wobble.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

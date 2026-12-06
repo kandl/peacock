@@ -1,0 +1,33 @@
+{
+  "kit": "amber",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "CRUSH",
+      "controls": [
+        { "param": "Bits", "widget": "knob" },
+        { "param": "Alias", "widget": "knob" },
+        { "param": "Crackle", "widget": "knob" },
+        { "param": "Output", "widget": "fader", "polarity": "bipolar" },
+
+        { "param": "Rate", "widget": "knob" },
+        { "param": "Jitter", "widget": "knob" },
+        { "param": "Noise", "widget": "knob" },
+        { "param": "Dice", "widget": "switch" },
+
+        { "param": "Curve", "widget": "knob", "overlay": "menu" },
+        { "param": "Lowpass", "widget": "knob" },
+        { "param": "Wobble", "widget": "knob" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" },
+
+        { "param": "Drive", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+        { "param": "Width", "widget": "knob" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

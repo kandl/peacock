@@ -1,0 +1,19 @@
+# shared instrument phrase, 120 bpm, seconds: t note velocity duration
+# bar 1-2: a Cmaj9-ish pad chord held 3.5 s
+0.00 48 90 3.50
+0.00 55 84 3.50
+0.00 59 80 3.50
+0.00 62 86 3.50
+# bar 3: an eighth-note line, mixed velocities, slightly overlapping
+4.00 60 100 0.30
+4.25 63 70 0.30
+4.50 67 90 0.30
+4.75 70 60 0.30
+5.00 72 110 0.30
+5.25 70 64 0.30
+5.50 67 96 0.30
+5.75 63 72 0.30
+# bar 4: a low note and a high dyad, held 1.5 s
+6.00 36 100 1.50
+6.00 67 80 1.50
+6.00 74 76 1.50

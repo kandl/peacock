@@ -1,0 +1,28 @@
+{
+  "name": "Halo",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Pskr",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Halo",
+  "knobs": [
+    { "parameter": 2, "label": "Decay" },
+    { "parameter": 4, "label": "Shimmer" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Size" },
+    { "parameter": 17, "label": "A/B Mix" },
+    { "parameter": 14, "label": "Freeze" }
+  ],
+  "file32": "VST/halo-arm32.so",
+  "file64": "VST/halo-arm64.so",
+  "description": "Shimmer reverb: an 8-line feedback delay network whose tail two shimmer voices pitch shift and feed back, up, down or both at once, so it climbs or falls in octaves, fifths or fourths. Pre-delay and the time between climbs follow the tempo. Detune for a chorused tail, Freeze to hold a chord.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

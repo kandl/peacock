@@ -1,0 +1,80 @@
+{
+  "kit": "violet",
+  "pages": [
+    {
+      "name": "PULSE",
+      "controls": [
+        { "param": "Rate", "widget": "knob", "overlay": "menu" },
+        { "param": "Gate Len", "widget": "knob" },
+        { "param": "Dynamics", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Output", "widget": "fader" },
+
+        { "param": "Length", "widget": "knob" },
+        { "param": "Depth", "widget": "knob" },
+        { "param": "Filter", "widget": "knob" },
+        "empty",
+
+        { "param": "Swing", "widget": "knob" },
+        { "param": "Mode", "widget": "switch" },
+        { "param": "Pattern", "widget": "knob", "overlay": "menu" },
+        "empty",
+
+        { "param": "Shape", "widget": "knob" },
+        { "param": "Stereo", "widget": "knob", "overlay": "menu" },
+        { "param": "Write", "widget": "switch" },
+        "empty"
+      ]
+    },
+    {
+      "name": "1-16",
+      "controls": [
+        { "param": "Step 1", "widget": "fader" },
+        { "param": "Step 5", "widget": "fader" },
+        { "param": "Step 9", "widget": "fader" },
+        { "param": "Step 13", "widget": "fader" },
+
+        { "param": "Step 2", "widget": "fader" },
+        { "param": "Step 6", "widget": "fader" },
+        { "param": "Step 10", "widget": "fader" },
+        { "param": "Step 14", "widget": "fader" },
+
+        { "param": "Step 3", "widget": "fader" },
+        { "param": "Step 7", "widget": "fader" },
+        { "param": "Step 11", "widget": "fader" },
+        { "param": "Step 15", "widget": "fader" },
+
+        { "param": "Step 4", "widget": "fader" },
+        { "param": "Step 8", "widget": "fader" },
+        { "param": "Step 12", "widget": "fader" },
+        { "param": "Step 16", "widget": "fader" }
+      ]
+    },
+    {
+      "name": "17-32",
+      "controls": [
+        { "param": "Step 17", "widget": "fader" },
+        { "param": "Step 21", "widget": "fader" },
+        { "param": "Step 25", "widget": "fader" },
+        { "param": "Step 29", "widget": "fader" },
+
+        { "param": "Step 18", "widget": "fader" },
+        { "param": "Step 22", "widget": "fader" },
+        { "param": "Step 26", "widget": "fader" },
+        { "param": "Step 30", "widget": "fader" },
+
+        { "param": "Step 19", "widget": "fader" },
+        { "param": "Step 23", "widget": "fader" },
+        { "param": "Step 27", "widget": "fader" },
+        { "param": "Step 31", "widget": "fader" },
+
+        { "param": "Step 20", "widget": "fader" },
+        { "param": "Step 24", "widget": "fader" },
+        { "param": "Step 28", "widget": "fader" },
+        { "param": "Step 32", "widget": "fader" }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

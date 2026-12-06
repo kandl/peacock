@@ -1,0 +1,58 @@
+{
+  "kit": "cyan",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "PATINA",
+      "controls": [
+        { "param": "Texture",     "widget": "knob", "overlay": "menu" },
+        { "param": "Mode",        "widget": "switch" },
+        { "param": "Amount",      "widget": "knob" },
+        { "param": "Pitch",       "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Rise",        "widget": "knob" },
+        { "param": "Fall",        "widget": "knob" },
+        { "param": "Low Cut",     "widget": "knob" },
+        { "param": "High Cut",    "widget": "knob" },
+
+        { "param": "Sensitivity", "widget": "knob" },
+        { "param": "Threshold",   "widget": "knob" },
+        { "param": "Duck",        "widget": "fader" },
+        { "param": "Input Mute",  "widget": "switch" },
+
+        { "param": "Match",       "widget": "knob" },
+        { "param": "Width",       "widget": "fader" },
+        { "param": "Output",      "widget": "fader" },
+        "empty"
+      ]
+    },
+    {
+      "name": "MOTION",
+      "controls": [
+        { "param": "Scatter",     "widget": "knob" },
+        { "param": "Grain",       "widget": "knob" },
+        { "param": "Fine",        "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift",       "widget": "knob" }
+      ]
+    },
+    {
+      "name": "FILE",
+      "controls": [
+        { "param": "Browse",      "widget": "knob" },
+        { "param": "Open",        "widget": "switch" },
+        { "param": "Back",        "widget": "switch" },
+        { "param": "Texture",     "widget": "knob", "overlay": "menu" }
+      ]
+    },
+    {
+      "name": "DICE",
+      "controls": [
+        { "param": "Dice",        "widget": "switch" },
+        { "param": "Dice Mode",   "widget": "knob", "overlay": "menu" },
+        "empty",
+        "empty"
+      ]
+    }
+  ],
+  "style": { "background": "ff121c1a" }
+}

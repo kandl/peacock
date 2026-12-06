@@ -1,0 +1,58 @@
+{
+  "kit": { "theme": "violet", "accent": "ff8a5cf6" },
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "RIPPLE",
+      "controls": [
+        { "param": "Sync", "widget": "switch" },
+        { "param": "Shape", "widget": "knob", "overlay": "menu" },
+        { "param": "Damping", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Mix", "widget": "fader" },
+
+        { "param": "Time", "widget": "knob", "visibleWhen": { "param": "Sync", "choice": "Off" } },
+        { "param": "Spread", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Climb", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Drift", "widget": "knob" },
+
+        { "param": "Division", "widget": "knob", "overlay": "menu",
+          "visibleWhen": { "param": "Sync", "choice": "On" } },
+        { "param": "Steps", "widget": "knob" },
+        { "param": "Smear", "widget": "knob" },
+        { "param": "Drift Rate", "widget": "knob" },
+
+        { "param": "Feedback", "widget": "knob" },
+        { "param": "Seed", "widget": "knob" },
+        { "param": "Freeze", "widget": "switch" },
+        { "param": "Width", "widget": "knob" }
+      ]
+    },
+    {
+      "name": "OUTPUT",
+      "controls": [
+        { "param": "Low Cut", "widget": "knob" },
+        { "param": "Dice", "widget": "switch" },
+        "empty",
+        "empty",
+
+        { "param": "High Cut", "widget": "knob" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" },
+        "empty",
+        "empty",
+
+        { "param": "Output", "widget": "fader" },
+        "empty",
+        "empty",
+        "empty",
+
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff120e1c"
+  }
+}

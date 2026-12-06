@@ -1,0 +1,41 @@
+{
+  "kit": "lime",
+  "pages": [
+    {
+      "name": "SWARM",
+      "controls": [
+        { "param": "Voices", "widget": "knob", "overlay": "menu" },
+        { "param": "Drift", "widget": "knob" },
+        { "param": "Grain", "widget": "knob" },
+        { "param": "Feedback", "widget": "knob" },
+
+        { "param": "Detune", "widget": "knob" },
+        { "param": "Drift Rate", "widget": "knob" },
+        { "param": "Interval", "widget": "knob", "overlay": "menu" },
+        { "param": "Damping", "widget": "knob" },
+
+        { "param": "Smear", "widget": "knob" },
+        { "param": "Wobble", "widget": "knob" },
+        { "param": "Int Level", "widget": "knob" },
+        { "param": "Tone", "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Spread", "widget": "knob" },
+        { "param": "Wobble Rate", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+        { "param": "Low Cut", "widget": "knob" }
+      ]
+    },
+    {
+      "name": "OUTPUT",
+      "controls": [
+        { "param": "Output", "widget": "fader" },
+        { "param": "Dice", "widget": "switch" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

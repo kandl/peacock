@@ -1,0 +1,17 @@
+{
+  "name": "Aura",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PaUr",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/aura-arm32.so",
+  "file64": "VST/aura-arm64.so",
+  "description": "Aura: an eight-voice additive synth that builds its tone from twenty-four sine partials, morphs between two spectra, and gives every partial its own drift, shimmer and bloom so a held chord never stands still.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

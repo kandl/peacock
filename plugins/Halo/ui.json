@@ -1,0 +1,40 @@
+{
+  "kit": "cyan",
+  "qlinkGroups": "columns",
+  "pages": [
+    {
+      "name": "HALO",
+      "controls": [
+        { "param": "Decay",     "widget": "knob" },
+        { "param": "Shimmer",   "widget": "knob" },
+        { "param": "Voice A",   "widget": "knob", "overlay": "menu" },
+        { "param": "Mix",       "widget": "fader" },
+
+        { "param": "Size",      "widget": "knob" },
+        { "param": "A/B Mix",   "widget": "knob" },
+        { "param": "Voice B",   "widget": "knob", "overlay": "menu" },
+        { "param": "Width",     "widget": "knob" },
+
+        { "param": "Pre-Delay", "widget": "knob", "visibleWhen": { "param": "Sync", "choice": "Off" } },
+        { "param": "Division",  "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "Sync", "choice": "On" } },
+        { "param": "Step",      "widget": "knob", "overlay": "menu" },
+        { "param": "Ducking",   "widget": "fader" },
+
+        { "param": "Sync",      "widget": "switch" },
+        { "param": "Freeze",    "widget": "switch" },
+        { "param": "Diffusion", "widget": "knob" },
+        { "param": "Output",    "widget": "fader" }
+      ]
+    },
+    {
+      "name": "TONE",
+      "controls": [
+        { "param": "Hi Damp",   "widget": "knob" },
+        { "param": "Low Cut",   "widget": "knob" },
+        { "param": "Mod Depth", "widget": "knob" },
+        { "param": "Mod Rate",  "widget": "knob" }
+      ]
+    }
+  ],
+  "style": { "background": "ff10161a" }
+}

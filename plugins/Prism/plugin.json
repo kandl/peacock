@@ -1,0 +1,28 @@
+{
+  "name": "Prism",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PpRs",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Prism",
+  "knobs": [
+    { "parameter": 2, "label": "Blur" },
+    { "parameter": 4, "label": "Drift" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Freeze" },
+    { "parameter": 6, "label": "Pitch" },
+    { "parameter": 8, "label": "Stretch" }
+  ],
+  "file32": "VST/prism-arm32.so",
+  "file64": "VST/prism-arm64.so",
+  "description": "Spectral effect: splits the sound into its partials to freeze a moment into a shimmering chord, blur it in time, let every partial drift out of tune on its own path, and shift, stretch or thin the harmonics.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

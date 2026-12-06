@@ -1,0 +1,51 @@
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "name": "LOOP",
+      "controls": [
+        { "param": "Sync", "widget": "switch" },
+        { "param": "Record", "widget": "knob", "overlay": "menu" },
+        { "param": "Wear", "widget": "knob" },
+        { "param": "Mix", "widget": "fader" },
+
+        { "param": "Length", "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "Sync", "choice": "On" } },
+        { "param": "Capture", "widget": "switch" },
+        { "param": "Darken", "widget": "knob" },
+        { "param": "Output", "widget": "fader" },
+
+        { "param": "Time", "widget": "knob", "visibleWhen": { "param": "Sync", "choice": "Off" } },
+        { "param": "Level", "widget": "knob" },
+        { "param": "Dropouts", "widget": "knob" },
+        { "param": "Saturation", "widget": "knob" },
+
+        { "param": "Feedback", "widget": "knob" },
+        { "param": "Fade", "widget": "knob" },
+        { "param": "Hiss", "widget": "knob" },
+        { "param": "Restore", "widget": "switch" }
+      ]
+    },
+    {
+      "name": "MOTION",
+      "controls": [
+        { "param": "Speed", "widget": "knob" },
+        { "param": "Wow", "widget": "knob" },
+        { "param": "Smear", "widget": "knob" },
+        { "param": "Dice", "widget": "switch" },
+
+        { "param": "Reverse", "widget": "switch" },
+        { "param": "Wow Rate", "widget": "knob" },
+        { "param": "Tone", "widget": "knob", "polarity": "bipolar" },
+        { "param": "Dice Mode", "widget": "knob", "overlay": "menu" },
+
+        { "param": "Flutter", "widget": "knob" },
+        { "param": "Flutter Rate", "widget": "knob" },
+        "empty",
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ember",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "PeMb",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/ember-arm32.so",
+  "file64": "VST/ember-arm64.so",
+  "description": "Ember: a monophonic analog synth. Three morphing oscillators with sync, FM and an output-to-mixer feedback loop into a Ladder, SVF or Scream filter, all at 2x oversampling, with drift, detune and wobble as first-class controls.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}

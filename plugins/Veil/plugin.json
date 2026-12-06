@@ -1,0 +1,28 @@
+{
+  "name": "Veil",
+  "manufacturer": "Peacock",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "PvEl",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Veil",
+  "knobs": [
+    { "parameter": 5, "label": "Depth" },
+    { "parameter": 4, "label": "Rate" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 2, "label": "Mode" },
+    { "parameter": 3, "label": "Voices" },
+    { "parameter": 8, "label": "Width" }
+  ],
+  "file32": "VST/veil-arm32.so",
+  "file64": "VST/veil-arm64.so",
+  "description": "Ensemble chorus: up to six modulated voices in three modes, from a single sway to a string-machine shimmer, with drift, stereo width and Clean, Warm or BBD character.",
+  "author": "Peacock",
+  "url": "",
+  "license": "MIT"
+}
